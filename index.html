@@ -846,99 +846,88 @@
         </div>
 
         <div class="lg:col-span-7">
-          <form id="mailbox-form" class="ink-box shadow-ink-lg bg-paper p-6 sm:p-8 space-y-5 relative">
-            <div class="flex items-center justify-between pb-4 border-b-2 border-ink font-mono text-xs font-bold">
-              <span>BUZÓN ESTUDIANTIL // GRADO 11°</span>
-              <span class="px-2 py-0.5 bg-acidGreen text-ink border border-ink">ABIERTO</span>
-            </div>
+          <form id="mailbox-form" name="buzon-estudiantil" method="POST" data-netlify="true" class="ink-box shadow-ink-lg bg-paper p-6 sm:p-8 space-y-5 relative">
+          <input type="hidden" name="form-name" value="buzon-estudiantil" />
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="student-name" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
-                  Nombre o Alias (Opcional)
-                </label>
-                <input 
-                  type="text" 
-                  id="student-name" 
-                  placeholder="Ej. Estudiante 10° / Anónimo"
-                  class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
-                />
-              </div>
+          <div class="flex items-center justify-between pb-4 border-b-2 border-ink font-mono text-xs font-bold">
+            <span>BUZÓN ESTUDIANTIL // GRADO 11°</span>
+            <span class="px-2 py-0.5 bg-acidGreen text-ink border border-ink">ABIERTO</span>
+          </div>
 
-              <div>
-                <label for="student-grade" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
-                  Grado o Estamento *
-                </label>
-                <select 
-                  id="student-grade" 
-                  required
-                  class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper"
-                >
-                  <option value="Grado 6°">Grado 6°</option>
-                  <option value="Grado 7°">Grado 7°</option>
-                  <option value="Grado 8°">Grado 8°</option>
-                  <option value="Grado 9°">Grado 9°</option>
-                  <option value="Grado 10°">Grado 10°</option>
-                  <option value="Grado 11°" selected>Grado 11°</option>
-                  <option value="Docente / Directivo">Docente / Directivo</option>
-                </select>
-              </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="student-name" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                Nombre o Alias (Opcional)
+              </label>
+              <input
+                type="text"
+                id="student-name"
+                name="nombre"
+                placeholder="Ej. Estudiante 10° / Anónimo"
+                class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
+              />
             </div>
 
             <div>
-              <label for="submission-topic" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
-                Tema *
+              <label for="student-grade" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                Grado o Estamento *
               </label>
-              <select 
-                id="submission-topic" 
+              <select
+                id="student-grade"
+                name="grado"
                 required
                 class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper"
               >
-                <option value="Asuntos Internos / Convivencia">Asuntos Internos / Convivencia</option>
-                <option value="Apoyo Académico Preventivo">Apoyo Académico Preventivo</option>
-                <option value="El Rincón de la Papelería / Actividades Lúdicas">El Rincón de la Papelería / Actividades Lúdicas</option>
-                <option value="Clubes, ARCE o Evento Musical">Clubes, ARCE o Evento Musical</option>
-                <option value="Nueva Propuesta Estudiantil">Nueva Propuesta Estudiantil</option>
+                <option value="Grado 6°">Grado 6°</option>
+                <option value="Grado 7°">Grado 7°</option>
+                <option value="Grado 8°">Grado 8°</option>
+                <option value="Grado 9°">Grado 9°</option>
+                <option value="Grado 10°">Grado 10°</option>
+                <option value="Grado 11°" selected>Grado 11°</option>
+                <option value="Docente / Directivo">Docente / Directivo</option>
               </select>
             </div>
+          </div>
 
-            <div>
-              <label for="submission-message" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
-                Tu idea o comentario *
-              </label>
-              <textarea 
-                id="submission-message" 
-                rows="4" 
-                required
-                placeholder="Escribe aquí tu idea, propuesta o inquietud de manera clara y respetuosa..."
-                class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
-              ></textarea>
-            </div>
+          <div>
+            <label for="submission-topic" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+              Tema *
+            </label>
+            <select
+              id="submission-topic"
+              name="tema"
+              required
+              class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper"
+            >
+              <option value="Asuntos Internos / Convivencia">Asuntos Internos / Convivencia</option>
+              <option value="Apoyo Académico Preventivo">Apoyo Académico Preventivo</option>
+              <option value="El Rincón de la Papelería / Actividades Lúdicas">El Rincón de la Papelería / Actividades Lúdicas</option>
+              <option value="Clubes, ARCE o Evento Musical">Clubes, ARCE o Evento Musical</option>
+              <option value="Nueva Propuesta Estudiantil">Nueva Propuesta Estudiantil</option>
+            </select>
+          </div>
 
-            <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <span class="font-mono text-[11px] font-bold text-graphite">* Tu aporte será tenido en cuenta por el equipo.</span>
-              <button type="submit" class="px-7 py-3.5 bg-ink text-paper border-2 border-ink shadow-red-ink font-poster text-xl tracking-wider uppercase hover:bg-banRed transition-colors">
-                ENVIAR MENSAJE
-              </button>
-            </div>
+          <div>
+            <label for="submission-message" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+              Tu idea o comentario *
+            </label>
+            <textarea
+              id="submission-message"
+              name="mensaje"
+              rows="4"
+              required
+              placeholder="Escribe aquí tu idea, propuesta o inquietud de manera clara y respetuosa..."
+              class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
+            ></textarea>
+          </div>
 
-            <div id="form-confirmation" class="hidden p-5 bg-paperAlt border-2 border-ink relative">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <span class="rubber-stamp text-base mb-2">MENSAJE RECIBIDO</span>
-                  <p class="font-mono text-xs font-bold text-ink mt-1">
-                    CÓDIGO DE SEGUIMIENTO: <span id="tracking-code" class="text-banRed">#11-000</span>
-                  </p>
-                  <p class="text-xs text-graphite mt-1 font-medium">
-                    Gracias por participar. Tu propuesta quedó registrada para su revisión con el equipo de Grado 11°.
-                  </p>
-                </div>
-                <button type="button" onclick="document.getElementById('form-confirmation').classList.add('hidden')" class="self-start px-2.5 py-1 border-2 border-ink bg-paper font-mono text-xs font-bold">
-                  CERRAR [X]
-                </button>
-              </div>
-            </div>
-          </form>
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <span class="font-mono text-[11px] text-graphite">* Tu aporte será tenido en cuenta por el equipo.</span>
+            <button type="submit" class="px-7 py-3.5 bg-ink text-paper border-2 border-ink shadow-red-ink font-poster text-xl tracking-wider uppercase hover:bg-banRed transition-colors">
+              ENVIAR MENSAJE
+            </button>
+          </div>
+        </form>
         </div>
 
       </div>
@@ -1371,41 +1360,7 @@
       }
     });
 
-    // =========================================================================
-    // 5. BUZÓN ESTUDIANTIL
-    // =========================================================================
-    const mailboxForm = document.getElementById('mailbox-form');
-    const submissionsList = document.getElementById('recent-submissions-list');
-    const submissionsWrapper = document.getElementById('recent-submissions-wrapper');
-
-    mailboxForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('student-name').value.trim() || 'Anónimo';
-      const grade = document.getElementById('student-grade').value;
-      const topic = document.getElementById('submission-topic').value;
-      const message = document.getElementById('submission-message').value.trim();
-      if (!message) return;
-
-      const code = '#11-' + Math.floor(100 + Math.random() * 900);
-      document.getElementById('tracking-code').textContent = code;
-      document.getElementById('form-confirmation').classList.remove('hidden');
-
-      submissionsWrapper.classList.remove('hidden');
-      const card = document.createElement('div');
-      card.className = 'p-3.5 bg-paper border-2 border-ink shadow-ink-sm text-xs';
-      card.innerHTML = `
-        <div class="flex items-center justify-between font-mono font-bold text-[11px] mb-1">
-          <span class="text-banRed">${code} • ${grade}</span>
-          <span class="px-1.5 py-0.5 bg-crashYellow border border-ink text-[9px]">ENVIADO</span>
-        </div>
-        <p class="text-ink font-semibold"></p>
-        <span class="font-mono text-[10px] text-graphite mt-1 block"></span>
-      `;
-      card.querySelector('p').textContent = message;
-      card.querySelectorAll('span')[2].textContent = `Tema: ${topic} | De: ${name}`;
-      submissionsList.prepend(card);
-      mailboxForm.reset();
-    });
+  
 
     // =========================================================================
     // 6. NAVEGACIÓN MÓVIL Y CIERRE DE MODALES
