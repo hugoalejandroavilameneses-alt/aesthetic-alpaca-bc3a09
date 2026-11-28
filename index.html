@@ -192,7 +192,59 @@
   header a:hover,
   nav a:hover {
     color: #F2C900 !important;
+  }/* Efecto táctil general para botones y propuestas */
+button, 
+.btn, 
+a[role="button"],
+input[type="submit"],
+.propuesta-card, /* Asegúrate de que coincida con la clase de tus propuestas */
+[onclick] {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.15s cubic-bezier(0.25, 0.8, 0.25, 1), 
+              box-shadow 0.2s ease, 
+              border-color 0.2s ease !important;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Elevación muy sutil al pasar el mouse (hover) */
+button:hover, 
+.btn:hover, 
+input[type="submit"]:hover,
+.propuesta-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.08);
+}
+
+/* Efecto de presión física al hacer clic (active) */
+button:active, 
+.btn:active, 
+a[role="button"]:active,
+input[type="submit"]:active,
+.propuesta-card:active,
+[onclick]:active {
+  transform: scale(0.97) translateY(0) !important;
+  box-shadow: 0 1px 4px rgba(255, 255, 255, 0.04) !important;
+}
+
+/* Onda de clic (Ripple) */
+.click-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22); /* Destello blanco translúcido para modo oscuro */
+  transform: scale(0);
+  animation: ripple-anim 0.55s ease-out forwards;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes ripple-anim {
+  to {
+    transform: scale(3.5);
+    opacity: 0;
   }
+}
 </style>
   <!-- Franja Superior -->
   <div class="bg-ink text-paper font-mono text-[11px] font-bold tracking-widest uppercase py-2 px-4 flex items-center justify-between border-b-[2.5px] border-ink">
