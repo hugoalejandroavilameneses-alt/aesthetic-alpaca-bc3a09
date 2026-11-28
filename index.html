@@ -244,6 +244,49 @@ input[type="submit"]:active,
     transform: scale(3.5);
     opacity: 0;
   }
+}/* Redondeo general para contenedores, tarjetas, botones, inputs y etiquetas */
+section,
+article,
+header,
+nav,
+aside,
+footer,
+button,
+.btn,
+a[role="button"],
+input,
+textarea,
+select,
+[class*="card"],
+[class*="box"],
+[class*="badge"],
+[class*="pill"],
+[class*="modal"],
+[class*="panel"] {
+  border-radius: 16px;
+}
+
+/* Botones, enlaces tipo botón, inputs y etiquetas más compactas con radio más suave */
+button,
+.btn,
+a[role="button"],
+input,
+textarea,
+select,
+[class*="badge"],
+[class*="pill"] {
+  border-radius: 12px;
+}
+
+/* Mantener las fotos cuadradas / afiladas (sin redondear) */
+img,
+picture,
+figure,
+.foto-candidata,
+.foto-perfil,
+.no-round,
+img[class*="rounded"] {
+  border-radius: 0px !important;
 }
 </style>
   <!-- Franja Superior -->
