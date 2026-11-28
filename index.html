@@ -1540,7 +1540,41 @@ input[type="submit"]:active,
     // Inicializar estado
     applyCandidateData(loadCandidateData());
     filterProposals('all');
-  </script>
+  </script><script>
+  document.addEventListener('click', function (e) {
+    // Detecta botones, inputs de envío y tarjetas de propuestas
+    const target = e.target.closest('button, .btn, a[role="button"], input[type="submit"], .propuesta-card, [onclick]');
+    
+    if (!target) return;
+
+    // Crea el elemento de la onda
+    const ripple = document.createElement('span');
+    ripple.classList.add('click-ripple');
+
+    // Calcula el tamaño y la posición exacta del clic
+    const rect = target.getBoundingClientRect();
+    const size = Math.max(rect.width, rect.height);
+    const x = e.clientX - rect.left - size / 2;
+    const y = e.clientY - rect.top - size / 2;
+
+    ripple.style.width = ripple.style.height = `${size}px`;
+    ripple.style.left = `${x}px`;
+    ripple.style.top = `${y}px`;
+
+    // Limpia ondas anteriores si dan muchos clics rápido
+    const existingRipple = target.querySelector('.click-ripple');
+    if (existingRipple) {
+      existingRipple.remove();
+    }
+
+    target.appendChild(ripple);
+
+    // Elimina el span cuando termina la animación
+    setTimeout(() => {
+      ripple.remove();
+    }, 550);
+  });
+</script>
 </body><script>
   (function () {
     // FECHA OBJETIVO: 10 días exactos desde el 28 de noviembre de 2026 (hora Colombia -05:00)
