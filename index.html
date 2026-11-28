@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PERSONERÍA 11° — Plan de Gobierno Estudiantil</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F6F4EE',
+            paperAlt: '#EDE9DE',
+            ink: '#111111',
+            banRed: '#D91E18',
+            trenchBlue: '#3A7CA5',
+            acidGreen: '#52B736',
+            crashYellow: '#F2C900',
+            graphite: '#4A4843'
+          },
+          fontFamily: {
+            poster: ['Anton', 'Impact', 'sans-serif'],
+            hand: ['Caveat', 'cursive'],
+            mono: ['Space Mono', 'monospace'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'ink': '6px 6px 0px #111111',
+            'ink-sm': '3px 3px 0px #111111',
+            'ink-lg': '10px 10px 0px #111111',
+            'red-ink': '6px 6px 0px #D91E18',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F6F4EE;
+      color: #111111;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(rgba(17, 17, 17, 0.045) 1px, transparent 0),
+        linear-gradient(to right, rgba(58, 124, 165, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(58, 124, 165, 0.06) 1px, transparent 1px);
+      background-size: 18px 18px, 48px 48px, 48px 48px;
+    }
+
+    .wash-blue {
+      background: radial-gradient(circle at 30% 35%, rgba(58, 124, 165, 0.26), rgba(58, 124, 165, 0.07) 55%, transparent 72%);
+    }
+    .wash-green {
+      background: radial-gradient(circle at 60% 45%, rgba(82, 183, 54, 0.24), rgba(82, 183, 54, 0.06) 55%, transparent 72%);
+    }
+    .wash-yellow {
+      background: radial-gradient(circle at 50% 50%, rgba(242, 201, 0, 0.30), rgba(242, 201, 0, 0.08) 55%, transparent 72%);
+    }
+
+    .ink-box {
+      border: 2.5px solid #111111;
+      background-color: #F6F4EE;
+    }
+
+    .masking-tape {
+      background-color: rgba(235, 226, 195, 0.88);
+      border-left: 1px dashed rgba(17, 17, 17, 0.25);
+      border-right: 1px dashed rgba(17, 17, 17, 0.25);
+      box-shadow: 0 2px 4px rgba(17, 17, 17, 0.12);
+    }
+
+    .rubber-stamp {
+      border: 3px solid #D91E18;
+      color: #D91E18;
+      font-family: 'Anton', sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.65rem;
+      display: inline-block;
+      transform: rotate(-3deg);
+      box-shadow: inset 0 0 0 1px rgba(217, 30, 24, 0.3);
+      background: rgba(246, 244, 238, 0.8);
+    }
+
+    .poster-title {
+      font-family: 'Anton', Impact, sans-serif;
+      line-height: 0.92;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+    }
+
+    @keyframes printScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-print-scroll {
+      display: flex;
+      width: max-content;
+      animation: printScroll 34s linear infinite;
+    }
+    .animate-print-scroll:hover {
+      animation-play-state: paused;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EDE9DE;
+      border-left: 2px solid #111111;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #111111;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D91E18;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crashYellow selection:text-ink">
+
+  <!-- Franja Superior -->
+  <div class="bg-ink text-paper font-mono text-[11px] font-bold tracking-widest uppercase py-2 px-4 flex items-center justify-between border-b-[2.5px] border-ink">
+    <div class="flex items-center gap-2.5">
+      <span class="inline-block w-2.5 h-2.5 bg-banRed border border-paper"></span>
+      <span>PERSONERÍA ESTUDIANTIL • GRADO 11°</span>
+    </div>
+    <div class="hidden sm:flex items-center gap-5">
+      <span>PLAN DE GOBIERNO</span>
+      <span class="text-crashYellow">COLOMBIA</span>
+    </div>
+  </div>
+
+  <!-- Navegación Principal -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b-[2.5px] border-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#portada" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 bg-ink text-paper flex items-center justify-center font-poster text-xl tracking-wider border-2 border-ink shadow-ink-sm group-hover:bg-banRed transition-colors">
+          11°
+        </div>
+        <div class="leading-none">
+          <div class="flex items-center gap-2">
+            <span class="font-poster text-xl sm:text-2xl tracking-wide uppercase text-ink">
+              PERSONERÍA 11°
+            </span>
+            <span class="font-hand font-bold text-lg text-acidGreen -rotate-3 hidden sm:inline">
+              por el cambio real
+            </span>
+          </div>
+          <span class="font-mono text-[10px] text-graphite tracking-widest uppercase block">
+            PLAN DE GOBIERNO ESTUDIANTIL
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 font-mono text-xs font-bold uppercase tracking-wider text-ink">
+        <a href="#enfoque" class="hover:text-banRed underline-offset-4 hover:underline">Enfoque</a>
+        <a href="#propuestas" class="hover:text-banRed underline-offset-4 hover:underline">Propuestas (12)</a>
+        <a href="#evento-musical" class="hover:text-banRed flex items-center gap-1.5">
+          <span>Evento Musical</span>
+          <span class="px-1.5 py-0.5 bg-crashYellow border border-ink text-[9px]">PRONTO</span>
+        </a>
+        <a href="#buzon" class="hover:text-banRed underline-offset-4 hover:underline">Buzón Estudiantil</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" onclick="openCustomizer()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-paperAlt border-2 border-ink shadow-ink-sm font-mono text-[11px] font-bold uppercase hover:bg-crashYellow transition-colors">
+          <span>✎ Editar Perfil</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 bg-paperAlt border-2 border-ink shadow-ink-sm text-ink hover:bg-crashYellow">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-paperAlt border-b-[2.5px] border-ink px-4 py-4 space-y-2.5 font-mono text-xs font-bold uppercase">
+      <a href="#enfoque" class="mobile-nav-link block py-2.5 px-3 bg-paper border-2 border-ink">Enfoque de Gestión</a>
+      <a href="#propuestas" class="mobile-nav-link block py-2.5 px-3 bg-paper border-2 border-ink">Las 12 Propuestas</a>
+      <a href="#evento-musical" class="mobile-nav-link block py-2.5 px-3 bg-crashYellow border-2 border-ink">Próximo Evento Musical</a>
+      <a href="#buzon" class="mobile-nav-link block py-2.5 px-3 bg-paper border-2 border-ink">Buzón Estudiantil</a>
+      <button type="button" onclick="openCustomizer()" class="w-full text-left py-2.5 px-3 bg-ink text-paper border-2 border-ink">
+        ✎ Personalizar Datos del Candidato
+      </button>
+    </div>
+  </header>
+
+  <!-- PORTADA -->
+  <section id="portada" class="relative border-b-[2.5px] border-ink overflow-hidden">
+    <div class="absolute -top-16 -left-20 w-96 h-96 wash-blue pointer-events-none"></div>
+    <div class="absolute bottom-0 right-1/4 w-[28rem] h-96 wash-green pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-20 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        
+        <!-- Columna Izquierda: Titular limpio sobre círculo rojo -->
+        <div class="lg:col-span-7 relative">
+          <div class="flex flex-wrap items-center gap-3 mb-6 relative z-10">
+            <span class="rubber-stamp text-sm sm:text-base">
+              PERSONERÍA ESTUDIANTIL · GRADO 11
+            </span>
+            <span class="px-3 py-1 bg-crashYellow border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase">
+              TARJETÓN #<span id="hero-ballot-badge">01</span>
+            </span>
+            <span id="hero-school-badge" class="px-3 py-1 bg-trenchBlue text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase">
+              INSTITUCIÓN EDUCATIVA
+            </span>
+          </div>
+
+          <div class="relative py-4 sm:py-6 select-none">
+            <!-- Círculo rojo de prohibición completamente despejado -->
+            <svg class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[290px] h-[290px] sm:w-[400px] sm:h-[400px] pointer-events-none z-0 opacity-95" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="200" cy="200" r="165" stroke="#D91E18" stroke-width="34"/>
+              <line x1="82" y1="82" x2="318" y2="318" stroke="#D91E18" stroke-width="34" stroke-linecap="butt"/>
+            </svg>
+
+            <h1 class="poster-title relative z-10 text-[56px] sm:text-[80px] xl:text-[92px] text-ink text-center sm:text-left tracking-tight drop-shadow-[3px_3px_0px_#F6F4EE]">
+              <span class="block">CERO EXCUSAS.</span>
+              <span class="block">MÁS GESTIÓN</span>
+              <span class="block">Y CRITERIO.</span>
+            </h1>
+
+            <div class="relative z-20 mt-3 sm:mt-2 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+              <span class="font-mono text-xs font-bold uppercase tracking-widest bg-ink text-paper px-2.5 py-1">
+                PLAN DE GOBIERNO 11°
+              </span>
+              <span class="font-hand font-bold text-2xl sm:text-3xl text-acidGreen -rotate-2 drop-shadow-[1px_1px_0px_#111111]">
+                &amp; Representación Real
+              </span>
+            </div>
+          </div>
+
+          <div class="relative z-10 mt-6 p-5 sm:p-6 ink-box shadow-ink bg-paper">
+            <div class="masking-tape w-24 h-5 absolute -top-2.5 left-6 -rotate-2"></div>
+            <p class="text-sm sm:text-base text-ink leading-relaxed font-medium">
+              Esta candidatura asume la <strong class="underline decoration-banRed decoration-2">Personería Estudiantil</strong> con criterio, diálogo respetuoso con docentes y rectoría, y soluciones preventivas reales para cada grado del colegio.
+            </p>
+            <div class="mt-4 pt-3 border-t-2 border-dashed border-ink/30">
+              <p id="hero-motto-text" class="font-hand font-bold text-xl sm:text-2xl text-trenchBlue leading-tight">
+                “No improvisamos promesas: construimos estructura, convivencia y legado.”
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 relative z-10">
+            <a href="#propuestas" class="inline-flex items-center justify-center gap-3 px-7 py-4 bg-ink text-paper border-2 border-ink shadow-red-ink font-poster text-xl tracking-wider uppercase hover:bg-banRed transition-colors">
+              <span>VER LAS 12 PROPUESTAS</span>
+              <span>→</span>
+            </a>
+            <a href="#buzon" class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-crashYellow text-ink border-2 border-ink shadow-ink font-mono text-xs font-bold uppercase tracking-wider hover:bg-paper transition-colors">
+              <span>DEJAR IDEA EN EL BUZÓN</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Ficha del Candidato -->
+        <div class="lg:col-span-5 relative">
+          <div class="absolute -inset-4 wash-blue pointer-events-none"></div>
+
+          <div class="relative ink-box shadow-ink-lg p-4 sm:p-5 bg-paper rotate-[0.75deg]">
+            <div class="masking-tape w-28 h-6 absolute -top-3 left-1/2 -translate-x-1/2 rotate-1 z-20"></div>
+
+            <div class="flex items-center justify-between pb-3 mb-3 border-b-2 border-ink font-mono text-[11px] font-bold">
+              <span>CANDIDATURA // GRADO 11°</span>
+              <span class="px-2 py-0.5 bg-banRed text-paper">PERSONERÍA</span>
+            </div>
+
+            <div class="relative aspect-[4/5] w-full border-[2.5px] border-ink bg-paperAlt overflow-hidden group">
+              <img 
+                id="candidate-photo"
+                src="https://placehold.co/800x1000/EDE9DE/111111?text=FOTO+OFICIAL%0ACANDIDATO+11%C2%B0" 
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/EDE9DE/111111?text=CANDIDATO+PERSONERIA+11';"
+                alt="Retrato del candidato a Personería Estudiantil" 
+                class="w-full h-full object-cover contrast-115 transition-transform duration-500 group-hover:scale-[1.02]"
+              />
+
+              <!-- Número en el Tarjetón -->
+              <div class="absolute top-3 right-3 bg-crashYellow border-[2.5px] border-ink shadow-ink-sm px-3.5 py-2 text-center rotate-2">
+                <span class="block font-mono text-[9px] font-bold uppercase tracking-widest text-ink">TARJETÓN</span>
+                <span id="card-ballot-number" class="font-poster text-3xl text-ink leading-none">01</span>
+              </div>
+
+              <!-- Sticker STOP en esquina -->
+              <div class="absolute top-3 left-3 -rotate-6 drop-shadow-[2px_2px_0px_#111111]">
+                <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="20,6 44,6 58,20 58,44 44,58 20,58 6,44 6,20" fill="#D91E18" stroke="#111111" stroke-width="3.5"/>
+                  <text x="32" y="37" text-anchor="middle" fill="#F6F4EE" font-family="Anton, sans-serif" font-size="15" letter-spacing="1">STOP</text>
+                </svg>
+              </div>
+
+              <!-- Sello Manual de Convivencia -->
+              <div class="absolute bottom-3 right-3 bg-paper border-2 border-ink px-2 py-1 text-center font-poster leading-none shadow-ink-sm">
+                <span class="block text-[9px] tracking-widest bg-ink text-paper px-1 py-0.5">MANUAL DE</span>
+                <span class="block text-sm tracking-tight text-ink py-0.5">CONVIVENCIA</span>
+                <span class="block text-[8px] font-mono font-bold bg-ink text-paper px-1 py-0.5">RIGOR Y DIÁLOGO</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t-2 border-ink flex items-center justify-between gap-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold text-trenchBlue uppercase tracking-widest block">
+                  ASPIRANTE A PERSONERO ESTUDIANTIL
+                </span>
+                <h2 id="candidate-name-display" class="font-poster text-2xl sm:text-3xl text-ink tracking-wide uppercase leading-none mt-1">
+                  CANDIDATO GRADO 11°
+                </h2>
+              </div>
+
+              <button type="button" onclick="openCustomizer()" class="shrink-0 px-3 py-2 bg-trenchBlue text-paper border-2 border-ink shadow-ink-sm font-mono text-[11px] font-bold uppercase hover:bg-ink transition-colors">
+                Personalizar
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CINTA EDITORIAL -->
+  <div class="border-b-[2.5px] border-ink bg-crashYellow py-3 overflow-hidden select-none">
+    <div class="animate-print-scroll font-poster text-lg sm:text-xl uppercase tracking-wider text-ink flex items-center gap-8">
+      <span class="flex items-center gap-8">
+        <span>ASUNTOS INTERNOS ESTUDIANTILES</span>
+        <span class="text-banRed">✖</span>
+        <span>GRUPOS DE APOYO PREVENTIVOS</span>
+        <span class="text-banRed">✖</span>
+        <span>CERO CUOTAS POR NOTAS</span>
+        <span class="text-banRed">✖</span>
+        <span>EL RINCÓN DE LA PAPELERÍA</span>
+        <span class="text-banRed">✖</span>
+        <span>PROGRAMA EL SUCESOR 10°</span>
+        <span class="text-banRed">✖</span>
+        <span>FERIA VOCACIONAL ARCE</span>
+        <span class="text-banRed">✖</span>
+      </span>
+      <span class="flex items-center gap-8" aria-hidden="true">
+        <span>ASUNTOS INTERNOS ESTUDIANTILES</span>
+        <span class="text-banRed">✖</span>
+        <span>GRUPOS DE APOYO PREVENTIVOS</span>
+        <span class="text-banRed">✖</span>
+        <span>CERO CUOTAS POR NOTAS</span>
+        <span class="text-banRed">✖</span>
+        <span>EL RINCÓN DE LA PAPELERÍA</span>
+        <span class="text-banRed">✖</span>
+        <span>PROGRAMA EL SUCESOR 10°</span>
+        <span class="text-banRed">✖</span>
+        <span>FERIA VOCACIONAL ARCE</span>
+        <span class="text-banRed">✖</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- ENFOQUE DE GESTIÓN -->
+  <section id="enfoque" class="border-b-[2.5px] border-ink py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <div class="lg:col-span-4 space-y-4">
+          <span class="rubber-stamp text-xs">NUESTRO ENFOQUE</span>
+          <h2 class="poster-title text-4xl sm:text-5xl text-ink">
+            CÓMO ASUMIMOS EL CARGO.
+          </h2>
+          <p class="text-sm sm:text-base text-graphite leading-relaxed font-medium">
+            La personería no es un concurso de popularidad ni un listado de promesas imposibles. Es una representación estudiantil que exige diálogo directo con rectoría, respeto al cuerpo docente y resultados visibles cada periodo.
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <!-- Pilar 1 -->
+          <div class="ink-box shadow-ink p-5 bg-paper relative">
+            <div class="w-8 h-8 bg-banRed text-paper border-2 border-ink font-poster text-lg flex items-center justify-center mb-3">
+              01
+            </div>
+            <h3 class="font-poster text-2xl text-ink uppercase tracking-wide mb-2">
+              Mediación con Datos
+            </h3>
+            <p class="text-sm text-graphite leading-relaxed">
+              Filtro objetivo de conflictos entre estudiantes y docentes siguiendo el Manual de Convivencia, con estadísticas por periodo y absoluta reserva de identidad.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="ink-box shadow-ink p-5 bg-paper relative">
+            <div class="w-8 h-8 bg-acidGreen text-ink border-2 border-ink font-poster text-lg flex items-center justify-center mb-3">
+              02
+            </div>
+            <h3 class="font-poster text-2xl text-ink uppercase tracking-wide mb-2">
+              Prevención Real
+            </h3>
+            <p class="text-sm text-graphite leading-relaxed">
+              Actuar apenas aparezca una dificultad académica o falta de materiales en el aula, sin esperar al cierre de periodo cuando ya es tarde.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="ink-box shadow-ink p-5 bg-paper relative">
+            <div class="w-8 h-8 bg-trenchBlue text-paper border-2 border-ink font-poster text-lg flex items-center justify-center mb-3">
+              03
+            </div>
+            <h3 class="font-poster text-2xl text-ink uppercase tracking-wide mb-2">
+              Relevo y Legado
+            </h3>
+            <p class="text-sm text-graphite leading-relaxed">
+              Preparar desde ya a los líderes de grado décimo mediante evaluación y acompañamiento para que el proceso continúe con disciplina el próximo año.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LAS 12 PROPUESTAS -->
+  <section id="propuestas" class="border-b-[2.5px] border-ink py-16 sm:py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <span class="rubber-stamp text-xs">PLAN PROGRAMÁTICO</span>
+            <span class="font-hand font-bold text-2xl text-acidGreen -rotate-2">12 propuestas concretas</span>
+          </div>
+          <h2 class="poster-title text-4xl sm:text-6xl text-ink">
+            PLAN DE GOBIERNO ESTUDIANTIL
+          </h2>
+        </div>
+
+        <p class="text-sm text-graphite max-w-md font-medium leading-relaxed ink-box p-3.5 shadow-ink-sm bg-paperAlt">
+          Filtra por eje temático o pulsa <strong class="text-ink underline decoration-banRed">«CÓMO FUNCIONA»</strong> en cada tarjeta para conocer su ejecución paso a paso.
+        </p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="flex flex-wrap items-center gap-3 mb-10 pb-6 border-b-2 border-ink" role="tablist" aria-label="Filtrar propuestas por eje">
+        <button type="button" data-filter="all" class="filter-btn px-4 py-2.5 border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider bg-ink text-paper transition-colors">
+          TODAS (12)
+        </button>
+        <button type="button" data-filter="convivencia" class="filter-btn px-4 py-2.5 border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider bg-paper text-ink hover:bg-crashYellow transition-colors">
+          CONVIVENCIA Y MÉRITO (03)
+        </button>
+        <button type="button" data-filter="economia" class="filter-btn px-4 py-2.5 border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider bg-paper text-ink hover:bg-crashYellow transition-colors">
+          ECONOMÍA Y COMUNIDAD (04)
+        </button>
+        <button type="button" data-filter="liderazgo" class="filter-btn px-4 py-2.5 border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider bg-paper text-ink hover:bg-crashYellow transition-colors">
+          LIDERAZGO Y CULTURA (05)
+        </button>
+      </div>
+
+      <!-- Cuadrícula con las 12 propuestas renderizadas directamente -->
+      <div id="proposals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- 01 -->
+        <article data-category="convivencia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.35deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-banRed text-paper">01</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Convivencia y Mérito</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Asuntos Internos Estudiantiles
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Mediación directa de conflictos entre estudiantes y docentes junto a mi equipo de asociados, aplicando un filtro estricto de justicia basado en el manual de convivencia y reportes estadísticos por periodo sin comprometer la privacidad.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Estadísticas de mejora por periodo</span>
+            </div>
+            <button type="button" onclick="openProposalModal('01')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article data-category="convivencia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[0.3deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-trenchBlue text-paper">02</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Convivencia y Mérito</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Grupos de Apoyo Preventivos
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Rediseño de los grupos de apoyo académico para activarlos apenas se detecte una falencia inicial y no al final del periodo, adaptando la ayuda a la realidad de cada estudiante.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Activación temprana ante falencias</span>
+            </div>
+            <button type="button" onclick="openProposalModal('02')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article data-category="economia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.2deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-acidGreen text-ink">03</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Economía y Comunidad</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              El Rincón de la Papelería
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Dotación de materiales básicos en cada salón financiada mediante actividades lúdicas, con un responsable por aula que lleve registro de préstamos y reposición ante daños o pérdidas.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Inventario activo y control por salón</span>
+            </div>
+            <button type="button" onclick="openProposalModal('03')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article data-category="liderazgo" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[0.35deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-banRed text-paper">04</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Liderazgo y Cultura</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              El Sucesor
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Programa de formación y evaluación («Prueba de calidad» mediante formulario y entrevistas) para líderes de grado décimo, garantizando continuidad, disciplina y ejemplo para el próximo año.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Relevo formado en todos los 10°</span>
+            </div>
+            <button type="button" onclick="openProposalModal('04')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 05 -->
+        <article data-category="economia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.3deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-trenchBlue text-paper">05</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Economía y Comunidad</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Actividades Lúdicas Semanales
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Dinámicas semanales organizadas por grado como motor de recaudación para la papelería, coordinadas con docentes y rectoría mediante talleres con gamificación para no afectar el rendimiento académico.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Fondo sostenible sin perder clases</span>
+            </div>
+            <button type="button" onclick="openProposalModal('05')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 06 -->
+        <article data-category="liderazgo" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[0.2deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-acidGreen text-ink">06</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Liderazgo y Cultura</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              ARCE (Reconocimiento de Cualidades Estudiantiles)
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Jornadas lúdicas, stands y prácticas voluntarias enfocadas en exploración vocacional y profesional según cada grado, evaluando pros y contras reales junto a estudiantes y docentes.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Exploración vocacional práctica</span>
+            </div>
+            <button type="button" onclick="openProposalModal('06')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 07 -->
+        <article data-category="economia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.25deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-crashYellow text-ink">07</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Economía y Comunidad</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Días de / del
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Conmemoración y celebración de fechas significativas (Día de la Madre, del Padre, del Profesor, del Inglés y otras jornadas olvidadas) para fortalecer la integración grupal y dar un respiro saludable.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Integración y calendario activo</span>
+            </div>
+            <button type="button" onclick="openProposalModal('07')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 08 -->
+        <article data-category="liderazgo" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[0.3deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-trenchBlue text-paper">08</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Liderazgo y Cultura</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Clubes con Vigías
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Implementación de vigías de convivencia dentro de los clubes estudiantiles para garantizar el orden, el respeto y el buen desarrollo de cada espacio.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">100% de clubes con vigía activo</span>
+            </div>
+            <button type="button" onclick="openProposalModal('08')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 09 -->
+        <article data-category="economia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.2deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-crashYellow text-ink">09</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Economía y Comunidad</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Música con Dedicatoria
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Espacios musicales en el colegio con reglas claras sobre lenguaje formativo y horarios definidos (con excepciones puntuales según el contexto del evento).
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Franjas musicales reguladas</span>
+            </div>
+            <button type="button" onclick="openProposalModal('09')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article data-category="liderazgo" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.35deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-acidGreen text-ink">10</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Liderazgo y Cultura</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Customización y Preservación del Colegio
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Intervención artística y mejora visual de espacios escolares impulsada por los estudiantes como ejercicio voluntario de expresión y cuidado ambiental.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Espacios intervenidos y cuidados</span>
+            </div>
+            <button type="button" onclick="openProposalModal('10')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article data-category="liderazgo" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[0.3deg] relative">
+          <div class="masking-tape w-20 h-4 absolute -top-2 right-6 rotate-2"></div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-banRed text-paper">11</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Liderazgo y Cultura</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Reconocimiento a los 3 Primeros Puestos
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Premiación real y significativa para los tres mejores estudiantes de cada grado, ajustada a sus intereses y al presupuesto gestionado, incentivando la excelencia académica.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">Premiación real por grado</span>
+            </div>
+            <button type="button" onclick="openProposalModal('11')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article data-category="convivencia" class="proposal-card ink-box shadow-ink bg-paper p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 rotate-[-0.2deg] relative">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-ink">
+              <span class="px-2.5 py-1 border-2 border-ink font-poster text-base tracking-wider bg-crashYellow text-ink">12</span>
+              <span class="font-mono text-[11px] font-bold uppercase text-graphite">Convivencia y Mérito</span>
+            </div>
+            <h3 class="font-poster text-2xl sm:text-[26px] text-ink uppercase leading-[1.05] mb-3">
+              Cero Cuotas para Aprobar Materias
+            </h3>
+            <p class="text-sm text-graphite font-medium leading-relaxed">
+              Compromiso firme para erradicar cualquier cobro o cuota innecesaria condicionada a notas; la evaluación debe responder exclusivamente al esfuerzo y aprendizaje del estudiante.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t-2 border-dashed border-ink/35">
+            <div class="font-mono text-[10px] font-bold uppercase text-graphite mb-3">
+              META: <span class="text-ink">100% notas basadas en esfuerzo</span>
+            </div>
+            <button type="button" onclick="openProposalModal('12')" class="w-full py-2.5 px-4 bg-paperAlt hover:bg-ink text-ink hover:text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase tracking-wider transition-colors flex items-center justify-between">
+              <span>CÓMO FUNCIONA</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMO EVENTO MUSICAL -->
+  <section id="evento-musical" class="border-b-[2.5px] border-ink py-16 sm:py-24 relative overflow-hidden">
+    <div class="absolute inset-0 wash-yellow pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="ink-box shadow-ink-lg bg-paper p-6 sm:p-10 lg:p-12 relative">
+        <div class="masking-tape w-28 h-6 absolute -top-3 left-8 -rotate-3"></div>
+        <div class="masking-tape w-28 h-6 absolute -top-3 right-8 rotate-2"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rubber-stamp text-sm">CULTURA &amp; MÚSICA</span>
+              <span class="font-mono text-xs font-bold px-2.5 py-1 bg-ink text-crashYellow uppercase">
+                PRÓXIMAMENTE
+              </span>
+            </div>
+
+            <h2 class="poster-title text-4xl sm:text-5xl text-ink">
+              PRÓXIMO EVENTO MUSICAL: <span class="text-banRed">MUY PRONTO.</span>
+            </h2>
+
+            <p class="text-sm sm:text-base text-graphite leading-relaxed font-medium">
+              Este espacio está preparado para el <strong class="text-ink">temporizador en cuenta regresiva</strong>. Una vez confirmada la fecha oficial junto a rectoría, el reloj comenzará a correr hacia una jornada musical pensada para integrar a todo el colegio.
+            </p>
+
+            <p class="font-hand font-bold text-2xl text-trenchBlue -rotate-1">
+              * Cuando el contador llegue a 00:00:00, comienza el evento.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="border-[2.5px] border-ink bg-paperAlt p-5 sm:p-6 shadow-ink relative">
+              <div class="flex items-center justify-between pb-3 mb-4 border-b-2 border-ink font-mono text-[11px] font-bold">
+                <span>CUENTA REGRESIVA // 11°</span>
+                <span class="text-banRed">EN PREPARACIÓN</span>
+              </div>
+
+              <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center">
+                <div class="bg-paper border-2 border-ink p-3 shadow-ink-sm">
+                  <span class="block font-poster text-3xl sm:text-4xl text-ink/40">--</span>
+                  <span class="font-mono text-[10px] font-bold uppercase text-graphite mt-1 block">DÍAS</span>
+                </div>
+                <div class="bg-paper border-2 border-ink p-3 shadow-ink-sm">
+                  <span class="block font-poster text-3xl sm:text-4xl text-ink/40">--</span>
+                  <span class="font-mono text-[10px] font-bold uppercase text-graphite mt-1 block">HORAS</span>
+                </div>
+                <div class="bg-paper border-2 border-ink p-3 shadow-ink-sm">
+                  <span class="block font-poster text-3xl sm:text-4xl text-ink/40">--</span>
+                  <span class="font-mono text-[10px] font-bold uppercase text-graphite mt-1 block">MIN</span>
+                </div>
+                <div class="bg-crashYellow border-2 border-ink p-3 shadow-ink-sm">
+                  <span class="block font-poster text-3xl sm:text-4xl text-banRed">--</span>
+                  <span class="font-mono text-[10px] font-bold uppercase text-ink mt-1 block">SEG</span>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-t-2 border-dashed border-ink/40 flex items-center justify-between font-mono text-[11px] font-bold">
+                <span>FECHA POR CONFIRMAR</span>
+                <span class="px-2 py-0.5 bg-ink text-paper">PRÓXIMAMENTE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUZÓN ESTUDIANTIL -->
+  <section id="buzon" class="border-b-[2.5px] border-ink py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <div class="lg:col-span-5 space-y-5">
+          <span class="rubber-stamp text-xs">PARTICIPACIÓN ESTUDIANTIL</span>
+          <h2 class="poster-title text-4xl sm:text-5xl text-ink">
+            BUZÓN ESTUDIANTIL
+          </h2>
+          <p class="text-sm sm:text-base text-graphite leading-relaxed font-medium">
+            Toda propuesta, inquietud académica o situación de convivencia merece ser escuchada con seriedad. Envía tu mensaje aquí para sumarlo al trabajo de la Personería.
+          </p>
+
+          <div class="ink-box p-5 bg-paperAlt shadow-ink-sm space-y-2">
+            <span class="font-mono text-xs font-bold uppercase text-banRed block">
+              ■ COMPROMISO DE PRIVACIDAD
+            </span>
+            <p class="text-xs text-graphite leading-relaxed font-medium">
+              Tu nombre es opcional. Cada mensaje se revisa con seriedad y criterio sin exponer la identidad de los estudiantes.
+            </p>
+          </div>
+
+          <div id="recent-submissions-wrapper" class="hidden space-y-3 pt-2">
+            <span class="font-mono text-xs font-bold uppercase text-ink block">
+              MENSAJES ENVIADOS EN ESTA SESIÓN:
+            </span>
+            <div id="recent-submissions-list" class="space-y-3"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="mailbox-form" class="ink-box shadow-ink-lg bg-paper p-6 sm:p-8 space-y-5 relative">
+            <div class="flex items-center justify-between pb-4 border-b-2 border-ink font-mono text-xs font-bold">
+              <span>BUZÓN ESTUDIANTIL // GRADO 11°</span>
+              <span class="px-2 py-0.5 bg-acidGreen text-ink border border-ink">ABIERTO</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="student-name" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                  Nombre o Alias (Opcional)
+                </label>
+                <input 
+                  type="text" 
+                  id="student-name" 
+                  placeholder="Ej. Estudiante 10° / Anónimo"
+                  class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
+                />
+              </div>
+
+              <div>
+                <label for="student-grade" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                  Grado o Estamento *
+                </label>
+                <select 
+                  id="student-grade" 
+                  required
+                  class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper"
+                >
+                  <option value="Grado 6°">Grado 6°</option>
+                  <option value="Grado 7°">Grado 7°</option>
+                  <option value="Grado 8°">Grado 8°</option>
+                  <option value="Grado 9°">Grado 9°</option>
+                  <option value="Grado 10°">Grado 10°</option>
+                  <option value="Grado 11°" selected>Grado 11°</option>
+                  <option value="Docente / Directivo">Docente / Directivo</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="submission-topic" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                Tema *
+              </label>
+              <select 
+                id="submission-topic" 
+                required
+                class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper"
+              >
+                <option value="Asuntos Internos / Convivencia">Asuntos Internos / Convivencia</option>
+                <option value="Apoyo Académico Preventivo">Apoyo Académico Preventivo</option>
+                <option value="El Rincón de la Papelería / Actividades Lúdicas">El Rincón de la Papelería / Actividades Lúdicas</option>
+                <option value="Clubes, ARCE o Evento Musical">Clubes, ARCE o Evento Musical</option>
+                <option value="Nueva Propuesta Estudiantil">Nueva Propuesta Estudiantil</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="submission-message" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                Tu idea o comentario *
+              </label>
+              <textarea 
+                id="submission-message" 
+                rows="4" 
+                required
+                placeholder="Escribe aquí tu idea, propuesta o inquietud de manera clara y respetuosa..."
+                class="w-full px-3.5 py-3 bg-paperAlt border-2 border-ink text-ink placeholder-graphite/60 text-sm font-medium focus:outline-none focus:bg-paper"
+              ></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <span class="font-mono text-[11px] font-bold text-graphite">* Tu aporte será tenido en cuenta por el equipo.</span>
+              <button type="submit" class="px-7 py-3.5 bg-ink text-paper border-2 border-ink shadow-red-ink font-poster text-xl tracking-wider uppercase hover:bg-banRed transition-colors">
+                ENVIAR MENSAJE
+              </button>
+            </div>
+
+            <div id="form-confirmation" class="hidden p-5 bg-paperAlt border-2 border-ink relative">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="rubber-stamp text-base mb-2">MENSAJE RECIBIDO</span>
+                  <p class="font-mono text-xs font-bold text-ink mt-1">
+                    CÓDIGO DE SEGUIMIENTO: <span id="tracking-code" class="text-banRed">#11-000</span>
+                  </p>
+                  <p class="text-xs text-graphite mt-1 font-medium">
+                    Gracias por participar. Tu propuesta quedó registrada para su revisión con el equipo de Grado 11°.
+                  </p>
+                </div>
+                <button type="button" onclick="document.getElementById('form-confirmation').classList.add('hidden')" class="self-start px-2.5 py-1 border-2 border-ink bg-paper font-mono text-xs font-bold">
+                  CERRAR [X]
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-paperAlt py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b-2 border-ink">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 bg-ink text-paper font-poster text-lg">11°</span>
+            <span class="font-poster text-2xl uppercase tracking-wide text-ink">
+              PERSONERÍA ESTUDIANTIL — <span id="footer-candidate-name">CANDIDATO GRADO 11°</span>
+            </span>
+          </div>
+          <p class="font-mono text-xs font-bold text-graphite mt-2">
+            <span id="footer-school-name">INSTITUCIÓN EDUCATIVA</span> • COLOMBIA
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" onclick="openCustomizer()" class="px-4 py-2.5 bg-crashYellow border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase hover:bg-paper transition-colors">
+            ✎ Personalizar Candidato
+          </button>
+          <a href="#portada" class="px-4 py-2.5 bg-ink text-paper border-2 border-ink shadow-ink-sm font-mono text-xs font-bold uppercase hover:bg-banRed transition-colors">
+            Volver Arriba ↑
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs font-bold text-graphite">
+        <span>PLAN DE GOBIERNO ESTUDIANTIL // REPRESENTACIÓN 11°</span>
+        <span class="font-hand text-xl text-ink">Hecho con criterio y voz estudiantil.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: DETALLE DE PROPUESTA -->
+  <div id="proposal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/80 backdrop-blur-xs">
+    <div class="ink-box shadow-ink-lg bg-paper max-w-2xl w-full overflow-hidden">
+      <div class="px-6 py-4 bg-ink text-paper flex items-center justify-between border-b-2 border-ink">
+        <span id="modal-axis-code" class="font-mono text-xs font-bold text-crashYellow uppercase tracking-widest">PROPUESTA 01</span>
+        <button type="button" onclick="closeProposalModal()" class="px-2.5 py-1 bg-banRed text-paper font-mono text-xs font-bold uppercase">
+          CERRAR [ESC]
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5 max-h-[82vh] overflow-y-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="modal-category-badge" class="px-3 py-1 bg-crashYellow border-2 border-ink font-mono text-xs font-bold uppercase">
+            CATEGORÍA
+          </span>
+          <span class="rubber-stamp text-xs">PLAN DE GOBIERNO 11°</span>
+        </div>
+
+        <h3 id="modal-title" class="poster-title text-3xl sm:text-4xl text-ink">
+          Título de la Propuesta
+        </h3>
+
+        <div class="space-y-4 text-sm leading-relaxed">
+          <div class="p-4 bg-paperAlt border-2 border-ink">
+            <span class="font-mono text-xs font-bold text-banRed uppercase block mb-1">
+              QUÉ PROPONE
+            </span>
+            <p id="modal-summary" class="text-ink font-semibold"></p>
+          </div>
+
+          <div class="p-4 bg-paper border-2 border-ink">
+            <span class="font-mono text-xs font-bold text-trenchBlue uppercase block mb-1">
+              CÓMO SE EJECUTARÁ
+            </span>
+            <p id="modal-mechanism" class="text-graphite font-medium"></p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono text-xs">
+            <div class="p-3.5 bg-paperAlt border-2 border-ink">
+              <span class="text-graphite font-bold block text-[10px]">PARTICIPANTES</span>
+              <span id="modal-actors" class="text-ink font-bold mt-1 block">Estudiantes y Personería</span>
+            </div>
+            <div class="p-3.5 bg-paperAlt border-2 border-ink">
+              <span class="text-graphite font-bold block text-[10px]">META DE CUMPLIMIENTO</span>
+              <span id="modal-kpi" class="text-banRed font-bold mt-1 block">Reporte por periodo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: PERSONALIZAR CANDIDATO -->
+  <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/80 backdrop-blur-xs">
+    <div class="ink-box shadow-ink-lg bg-paper max-w-lg w-full overflow-hidden">
+      <div class="px-6 py-4 bg-ink text-paper flex items-center justify-between border-b-2 border-ink">
+        <span class="font-mono text-xs font-bold text-crashYellow uppercase tracking-widest">EDITAR PERFIL DEL CANDIDATO</span>
+        <button type="button" onclick="closeCustomizer()" class="px-2.5 py-1 bg-banRed text-paper font-mono text-xs font-bold">
+          [X]
+        </button>
+      </div>
+      <form id="customizer-form" class="p-6 space-y-4 max-h-[85vh] overflow-y-auto">
+        <p class="text-xs text-graphite font-medium leading-relaxed">
+          Los cambios se guardan automáticamente en este navegador para personalizar tu presentación de campaña.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="sm:col-span-2">
+            <label for="input-cand-name" class="block font-mono text-xs font-bold uppercase text-ink mb-1">Nombre del Candidato</label>
+            <input type="text" id="input-cand-name" placeholder="Tu nombre completo" class="w-full px-3 py-2.5 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper" />
+          </div>
+
+          <div>
+            <label for="input-cand-number" class="block font-mono text-xs font-bold uppercase text-ink mb-1">N° Tarjetón</label>
+            <input type="text" id="input-cand-number" maxlength="3" placeholder="01" class="w-full px-3 py-2.5 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper" />
+          </div>
+        </div>
+
+        <div>
+          <label for="input-cand-school" class="block font-mono text-xs font-bold uppercase text-ink mb-1">Nombre del Colegio / Institución</label>
+          <input type="text" id="input-cand-school" placeholder="Ej. Institución Educativa..." class="w-full px-3 py-2.5 bg-paperAlt border-2 border-ink text-ink text-sm font-bold focus:outline-none focus:bg-paper" />
+        </div>
+
+        <div>
+          <label for="input-cand-motto" class="block font-mono text-xs font-bold uppercase text-ink mb-1">Lema de Campaña</label>
+          <textarea id="input-cand-motto" rows="2" class="w-full px-3 py-2.5 bg-paperAlt border-2 border-ink text-ink text-sm font-medium focus:outline-none focus:bg-paper"></textarea>
+        </div>
+
+        <div class="p-3.5 bg-paperAlt border-2 border-ink space-y-2.5">
+          <label for="input-cand-photo-file" class="block font-mono text-xs font-bold uppercase text-ink">
+            Subir Foto del Candidato (Desde tu dispositivo)
+          </label>
+          <input type="file" id="input-cand-photo-file" accept="image/*" class="block w-full text-xs font-mono text-ink file:mr-3 file:py-2 file:px-3 file:border-2 file:border-ink file:bg-crashYellow file:text-ink file:font-bold file:uppercase hover:file:bg-paper cursor-pointer" />
+          <label for="input-cand-photo-url" class="block font-mono text-[10px] text-graphite">
+            O pega una URL de imagen pública:
+          </label>
+          <input type="url" id="input-cand-photo-url" placeholder="https://..." class="w-full px-3 py-2 bg-paper border-2 border-ink text-ink text-xs focus:outline-none" />
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3">
+          <button type="button" onclick="resetCandidateData()" class="px-3 py-2 border-2 border-ink bg-paperAlt text-banRed font-mono text-xs font-bold uppercase hover:bg-banRed hover:text-paper">
+            Restaurar
+          </button>
+          <div class="flex items-center gap-2.5">
+            <button type="button" onclick="closeCustomizer()" class="px-4 py-2 border-2 border-ink bg-paper text-ink font-mono text-xs font-bold uppercase">
+              Cancelar
+            </button>
+            <button type="submit" class="px-5 py-2 border-2 border-ink bg-ink text-paper shadow-ink-sm font-mono text-xs font-bold uppercase hover:bg-acidGreen hover:text-ink">
+              Guardar Cambios
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATOS DETALLADOS DE LAS 12 PROPUESTAS
+    // =========================================================================
+    const proposalsData = [
+      {
+        id: '01',
+        category: 'convivencia',
+        categoryLabel: 'Convivencia y Mérito',
+        title: 'Asuntos Internos Estudiantiles',
+        summary: 'Mediación directa de conflictos entre estudiantes y docentes junto a mi equipo de asociados, aplicando un filtro estricto de justicia basado en el manual de convivencia y reportes estadísticos por periodo sin comprometer la privacidad.',
+        mechanism: 'El personero y su equipo de asociados tomarán cada situación entre estudiantes y profesores para clasificarla mediante un filtro estricto que garantice la mayor justicia posible siguiendo rigurosamente el manual de convivencia. Las estadísticas se llevarán cada periodo para demostrar la mejora en la convivencia sin comprometer la privacidad de las personas implicadas.',
+        actors: 'Estudiantes, Docentes, Equipo de Personería',
+        kpi: 'Estadísticas de mejora por periodo'
+      },
+      {
+        id: '02',
+        category: 'convivencia',
+        categoryLabel: 'Convivencia y Mérito',
+        title: 'Grupos de Apoyo Preventivos',
+        summary: 'Rediseño de los grupos de apoyo académico para activarlos apenas se detecte una falencia inicial y no al final del periodo, adaptando la ayuda a la realidad de cada estudiante.',
+        mechanism: 'A partir de la revisión de experiencias previas, se reorganizará la administración de los grupos de apoyo para activarlos de manera temprana apenas surja una dificultad académica —y no solo al final cuando el estudiante ya va perdiendo—, ajustando el acompañamiento según cada caso.',
+        actors: 'Estudiantes monitores, Estudiantes focalizados',
+        kpi: 'Activación temprana ante falencias'
+      },
+      {
+        id: '03',
+        category: 'economia',
+        categoryLabel: 'Economía y Comunidad',
+        title: 'El Rincón de la Papelería',
+        summary: 'Dotación de materiales básicos en cada salón financiada mediante actividades lúdicas, con un responsable por aula que lleve registro de préstamos y reposición ante daños o pérdidas.',
+        mechanism: 'Mediante actividades lúdicas con enfoque de recaudación de fondos se dotará una papelería en los salones para evitar que falten materiales en clase. Habrá un responsable por aula con un listado de préstamos; si alguien roba o daña un material, deberá reponerlo.',
+        actors: 'Responsables por salón, Estudiantes de cada grado',
+        kpi: 'Inventario activo y control por salón'
+      },
+      {
+        id: '04',
+        category: 'liderazgo',
+        categoryLabel: 'Liderazgo y Cultura',
+        title: 'El Sucesor',
+        summary: 'Programa de formación y evaluación («Prueba de calidad» mediante formulario y entrevistas) para líderes de grado décimo, garantizando continuidad, disciplina y ejemplo para el próximo año.',
+        mechanism: 'En todos los grados décimo se aplicará una «Prueba de calidad» con formulario y preguntas directas para evaluar el criterio de los futuros líderes, acompañada de documentación y muestras fotográficas para que den ejemplo, sigan las propuestas al pie de la letra y mantengan el equilibrio del colegio.',
+        actors: 'Personería 11°, Líderes de Grado 10°',
+        kpi: 'Relevo formado en todos los 10°'
+      },
+      {
+        id: '05',
+        category: 'economia',
+        categoryLabel: 'Economía y Comunidad',
+        title: 'Actividades Lúdicas Semanales',
+        summary: 'Dinámicas semanales organizadas por grado como motor de recaudación para la papelería, coordinadas con docentes y rectoría mediante talleres con gamificación para no afectar el rendimiento académico.',
+        mechanism: 'Cada grado realizará actividades lúdicas semanales como fórmula principal para sostener un flujo constante de recursos para la papelería. Se coordinarán con rectoría y docentes compensando las horas o aplicando talleres con gamificación para cuidar el aprendizaje.',
+        actors: 'Rectoría, Docentes, Estudiantes por grado',
+        kpi: 'Fondo sostenible sin perder clases'
+      },
+      {
+        id: '06',
+        category: 'liderazgo',
+        categoryLabel: 'Liderazgo y Cultura',
+        title: 'ARCE (Reconocimiento de Cualidades Estudiantiles)',
+        summary: 'Jornadas lúdicas, stands y prácticas voluntarias enfocadas en exploración vocacional y profesional según cada grado, evaluando pros y contras reales junto a estudiantes y docentes.',
+        mechanism: 'A través de dinámicas lúdicas, stands y prácticas voluntarias según el grado y los intereses profesionales de cada estudiante —incluyendo prácticas con profesores cuando sea posible— se evaluarán los pros y contras reales de cada profesión para orientar su elección de vida.',
+        actors: 'Estudiantes, Docentes, Orientación',
+        kpi: 'Exploración vocacional práctica'
+      },
+      {
+        id: '07',
+        category: 'economia',
+        categoryLabel: 'Economía y Comunidad',
+        title: 'Días de / del',
+        summary: 'Conmemoración y celebración de fechas significativas (Día de la Madre, del Padre, del Profesor, del Inglés y otras jornadas olvidadas) para fortalecer la integración grupal y dar un respiro saludable.',
+        mechanism: 'Junto a las actividades lúdicas, se organizarán celebraciones y conmemoraciones como el Día de la Madre, del Padre, del Profesor, del Inglés y otras fechas que suelen pasarse por alto, coordinando horarios con rectoría y docentes para fomentar la participación grupal.',
+        actors: 'Rectoría, Docentes, Comité Estudiantil 11°',
+        kpi: 'Integración y calendario activo'
+      },
+      {
+        id: '08',
+        category: 'liderazgo',
+        categoryLabel: 'Liderazgo y Cultura',
+        title: 'Clubes con Vigías',
+        summary: 'Implementación de vigías de convivencia dentro de los clubes estudiantiles para garantizar el orden, el respeto y el buen desarrollo de cada espacio.',
+        mechanism: 'Los clubes estudiantiles contarán con vigías de convivencia encargados de mantener el orden y acompañar a los participantes para asegurar un ambiente respetuoso y organizado en cada sesión.',
+        actors: 'Coordinadores de clubes, Vigías de Convivencia',
+        kpi: '100% de clubes con vigía activo'
+      },
+      {
+        id: '09',
+        category: 'economia',
+        categoryLabel: 'Economía y Comunidad',
+        title: 'Música con Dedicatoria',
+        summary: 'Espacios musicales en el colegio con reglas claras sobre lenguaje formativo y horarios definidos (con excepciones puntuales según el contexto del evento).',
+        mechanism: 'Se habilitarán espacios de música con dedicatoria bajo normas claras que eviten canciones con lenguaje no deseado o poco formativo, contemplando excepciones puntuales según el momento o actividad institucional.',
+        actors: 'Comité estudiantil, Bienestar Escolar',
+        kpi: 'Franjas musicales reguladas'
+      },
+      {
+        id: '10',
+        category: 'liderazgo',
+        categoryLabel: 'Liderazgo y Cultura',
+        title: 'Customización y Preservación del Colegio',
+        summary: 'Intervención artística y mejora visual de espacios escolares impulsada por los estudiantes como ejercicio voluntario de expresión y cuidado ambiental.',
+        mechanism: 'Se impulsará la customización formal y preservación de distintos espacios del colegio con ayuda voluntaria de los estudiantes, planteada no como obligación sino como una actividad ambientalista y de libre expresión.',
+        actors: 'Voluntariado estudiantil, Comité Ambiental',
+        kpi: 'Espacios intervenidos y cuidados'
+      },
+      {
+        id: '11',
+        category: 'liderazgo',
+        categoryLabel: 'Liderazgo y Cultura',
+        title: 'Reconocimiento a los 3 Primeros Puestos',
+        summary: 'Premiación real y significativa para los tres mejores estudiantes de cada grado, ajustada a sus intereses y al presupuesto gestionado, incentivando la excelencia académica.',
+        mechanism: 'Se entregará un reconocimiento total con premiación real a los primeros 3 puestos de cada grado, adaptada a los gustos de los estudiantes y al presupuesto disponible para reafirmar que el esfuerzo académico vale la pena.',
+        actors: 'Personería, Coordinación Académica, Estudiantes',
+        kpi: 'Premiación real por grado'
+      },
+      {
+        id: '12',
+        category: 'convivencia',
+        categoryLabel: 'Convivencia y Mérito',
+        title: 'Cero Cuotas para Aprobar Materias',
+        summary: 'Compromiso firme para erradicar cualquier cobro o cuota innecesaria condicionada a notas; la evaluación debe responder exclusivamente al esfuerzo y aprendizaje del estudiante.',
+        mechanism: 'Veeduría directa desde la Personería para evitar por completo que el dinero o cuotas innecesarias se utilicen para rellenar notas o aprobar materias, defendiendo que únicamente se valore el esfuerzo del estudiante por aprender.',
+        actors: 'Personería, Coordinación Académica, Docentes',
+        kpi: '100% notas basadas en esfuerzo'
+      }
+    ];
+
+    // =========================================================================
+    // 2. FILTRADO POR CATEGORÍA
+    // =========================================================================
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const proposalCards = document.querySelectorAll('.proposal-card');
+
+    function filterProposals(filter = 'all') {
+      proposalCards.forEach(card => {
+        if (filter === 'all' || card.dataset.category === filter) {
+          card.classList.remove('hidden');
+          card.classList.add('flex');
+        } else {
+          card.classList.add('hidden');
+          card.classList.remove('flex');
+        }
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-ink', 'text-paper');
+          b.classList.add('bg-paper', 'text-ink');
+        });
+        btn.classList.remove('bg-paper', 'text-ink');
+        btn.classList.add('bg-ink', 'text-paper');
+        filterProposals(btn.dataset.filter);
+      });
+    });
+
+    // =========================================================================
+    // 3. MODAL DETALLE DE PROPUESTA
+    // =========================================================================
+    const proposalModal = document.getElementById('proposal-modal');
+
+    function openProposalModal(id) {
+      const item = proposalsData.find(p => p.id === id);
+      if (!item) return;
+      document.getElementById('modal-axis-code').textContent = `PROPUESTA ${item.id}`;
+      document.getElementById('modal-category-badge').textContent = item.categoryLabel;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-summary').textContent = item.summary;
+      document.getElementById('modal-mechanism').textContent = item.mechanism;
+      document.getElementById('modal-actors').textContent = item.actors;
+      document.getElementById('modal-kpi').textContent = item.kpi;
+      proposalModal.classList.remove('hidden');
+      proposalModal.classList.add('flex');
+    }
+
+    function closeProposalModal() {
+      proposalModal.classList.add('hidden');
+      proposalModal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 4. PERSONALIZAR CANDIDATO (LOCALSTORAGE + FOTO)
+    // =========================================================================
+    const STORAGE_KEY = 'personeria_11_dbd_candidate_v2';
+    const defaultCandidate = {
+      name: 'CANDIDATO GRADO 11°',
+      number: '01',
+      school: 'INSTITUCIÓN EDUCATIVA',
+      motto: '“No improvisamos promesas: construimos estructura, convivencia y legado.”',
+      photo: 'https://placehold.co/800x1000/EDE9DE/111111?text=FOTO+OFICIAL%0ACANDIDATO+11%C2%B0'
+    };
+
+    function loadCandidateData() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        return { ...defaultCandidate, ...(saved || {}) };
+      } catch (err) {
+        return { ...defaultCandidate };
+      }
+    }
+
+    function applyCandidateData(data) {
+      document.getElementById('candidate-name-display').textContent = data.name;
+      document.getElementById('footer-candidate-name').textContent = data.name;
+      document.getElementById('hero-ballot-badge').textContent = data.number;
+      document.getElementById('card-ballot-number').textContent = data.number;
+      document.getElementById('hero-school-badge').textContent = data.school;
+      document.getElementById('footer-school-name').textContent = data.school;
+      document.getElementById('hero-motto-text').textContent = data.motto;
+      document.getElementById('candidate-photo').src = data.photo;
+
+      document.getElementById('input-cand-name').value = data.name;
+      document.getElementById('input-cand-number').value = data.number;
+      document.getElementById('input-cand-school').value = data.school;
+      document.getElementById('input-cand-motto').value = data.motto;
+    }
+
+    const customizerModal = document.getElementById('customizer-modal');
+
+    function openCustomizer() {
+      applyCandidateData(loadCandidateData());
+      customizerModal.classList.remove('hidden');
+      customizerModal.classList.add('flex');
+    }
+
+    function closeCustomizer() {
+      customizerModal.classList.add('hidden');
+      customizerModal.classList.remove('flex');
+    }
+
+    function resetCandidateData() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {}
+      applyCandidateData(defaultCandidate);
+      document.getElementById('input-cand-photo-file').value = '';
+      document.getElementById('input-cand-photo-url').value = '';
+      closeCustomizer();
+    }
+
+    document.getElementById('customizer-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const current = loadCandidateData();
+      const updated = {
+        name: document.getElementById('input-cand-name').value.trim() || defaultCandidate.name,
+        number: document.getElementById('input-cand-number').value.trim() || defaultCandidate.number,
+        school: document.getElementById('input-cand-school').value.trim() || defaultCandidate.school,
+        motto: document.getElementById('input-cand-motto').value.trim() || defaultCandidate.motto,
+        photo: current.photo
+      };
+
+      const fileInput = document.getElementById('input-cand-photo-file');
+      const urlInput = document.getElementById('input-cand-photo-url').value.trim();
+
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          updated.photo = evt.target.result;
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+          } catch (err) {}
+          applyCandidateData(updated);
+          closeCustomizer();
+        };
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        if (urlInput) {
+          updated.photo = urlInput;
+        }
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+        } catch (err) {}
+        applyCandidateData(updated);
+        closeCustomizer();
+      }
+    });
+
+    // =========================================================================
+    // 5. BUZÓN ESTUDIANTIL
+    // =========================================================================
+    const mailboxForm = document.getElementById('mailbox-form');
+    const submissionsList = document.getElementById('recent-submissions-list');
+    const submissionsWrapper = document.getElementById('recent-submissions-wrapper');
+
+    mailboxForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('student-name').value.trim() || 'Anónimo';
+      const grade = document.getElementById('student-grade').value;
+      const topic = document.getElementById('submission-topic').value;
+      const message = document.getElementById('submission-message').value.trim();
+      if (!message) return;
+
+      const code = '#11-' + Math.floor(100 + Math.random() * 900);
+      document.getElementById('tracking-code').textContent = code;
+      document.getElementById('form-confirmation').classList.remove('hidden');
+
+      submissionsWrapper.classList.remove('hidden');
+      const card = document.createElement('div');
+      card.className = 'p-3.5 bg-paper border-2 border-ink shadow-ink-sm text-xs';
+      card.innerHTML = `
+        <div class="flex items-center justify-between font-mono font-bold text-[11px] mb-1">
+          <span class="text-banRed">${code} • ${grade}</span>
+          <span class="px-1.5 py-0.5 bg-crashYellow border border-ink text-[9px]">ENVIADO</span>
+        </div>
+        <p class="text-ink font-semibold"></p>
+        <span class="font-mono text-[10px] text-graphite mt-1 block"></span>
+      `;
+      card.querySelector('p').textContent = message;
+      card.querySelectorAll('span')[2].textContent = `Tema: ${topic} | De: ${name}`;
+      submissionsList.prepend(card);
+      mailboxForm.reset();
+    });
+
+    // =========================================================================
+    // 6. NAVEGACIÓN MÓVIL Y CIERRE DE MODALES
+    // =========================================================================
+    const mobileMenu = document.getElementById('mobile-menu');
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProposalModal();
+        closeCustomizer();
+      }
+    });
+
+    [proposalModal, customizerModal].forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeProposalModal();
+          closeCustomizer();
+        }
+      });
+    });
+
+    // Inicializar estado
+    applyCandidateData(loadCandidateData());
+    filterProposals('all');
+  </script>
+</body>
+</html>
